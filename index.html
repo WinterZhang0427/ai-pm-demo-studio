@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 产品经理 Demo 台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Demo navigation">
+        <div class="brand-block">
+          <div class="brand-mark">AI</div>
+          <div>
+            <h1>AI PM Demo 台</h1>
+            <p>腾讯 / 阿里 / 京东面试作品集</p>
+          </div>
+        </div>
+
+        <nav class="demo-tabs" aria-label="Demo tabs">
+          <button class="tab-button active" type="button" data-demo="commerce">
+            <span class="tab-icon">购</span>
+            <span>智能 AI 导购</span>
+          </button>
+          <button class="tab-button" type="button" data-demo="ads">
+            <span class="tab-icon">广</span>
+            <span>广告商业化 AI</span>
+          </button>
+          <button class="tab-button" type="button" data-demo="game">
+            <span class="tab-icon">游</span>
+            <span>种田肉鸽 AI</span>
+          </button>
+          <button class="tab-button" type="button" data-demo="lab">
+            <span class="tab-icon">评</span>
+            <span>鲁棒性评估台</span>
+          </button>
+          <button class="tab-button" type="button" data-demo="germany">
+            <span class="tab-icon">德</span>
+            <span>德国留学 Agent</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-panel">
+          <p class="eyebrow">作品集定位</p>
+          <p>
+            用同一套产品语言覆盖检索增强、意图澄清、weighted sum、多目标排序、生态联动和风控评测。
+          </p>
+        </div>
+      </aside>
+
+      <main class="main" id="app" aria-live="polite"></main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
